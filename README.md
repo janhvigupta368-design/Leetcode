@@ -321,6 +321,7 @@ About the leetcode questions
 ## Breadth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/janhvigupta368-design/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/janhvigupta368-design/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Stack
@@ -395,6 +396,7 @@ About the leetcode questions
 ## Depth-First Search
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/janhvigupta368-design/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/janhvigupta368-design/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Union-Find
@@ -408,6 +410,7 @@ About the leetcode questions
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/janhvigupta368-design/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -433,4 +436,12 @@ About the leetcode questions
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/janhvigupta368-design/Leetcode/tree/master/3934-smallest-unique-subarray) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
