@@ -129,6 +129,7 @@ About the leetcode questions
 | [0234-palindrome-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/janhvigupta368-design/Leetcode/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Enumeration
 |  |
 | ------- |
@@ -398,6 +399,7 @@ About the leetcode questions
 | [0206-reverse-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0328-odd-even-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Binary Indexed Tree
 |  |
 | ------- |
