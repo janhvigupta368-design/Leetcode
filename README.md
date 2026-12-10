@@ -74,6 +74,7 @@ About the leetcode questions
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/janhvigupta368-design/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/janhvigupta368-design/Leetcode/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/janhvigupta368-design/Leetcode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/janhvigupta368-design/Leetcode/tree/master/0043-multiply-strings) |
@@ -296,6 +297,7 @@ About the leetcode questions
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/janhvigupta368-design/Leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0203-remove-linked-list-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0206-reverse-linked-list) |
@@ -393,6 +395,7 @@ About the leetcode questions
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/janhvigupta368-design/Leetcode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0061-rotate-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0061-rotate-list) |
