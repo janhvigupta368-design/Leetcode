@@ -55,6 +55,7 @@ About the leetcode questions
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/janhvigupta368-design/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/janhvigupta368-design/Leetcode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2295-replace-elements-in-an-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2363-merge-similar-items](https://github.com/janhvigupta368-design/Leetcode/tree/master/2363-merge-similar-items) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/janhvigupta368-design/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/janhvigupta368-design/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -114,6 +115,7 @@ About the leetcode questions
 | [0268-missing-number](https://github.com/janhvigupta368-design/Leetcode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/janhvigupta368-design/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0912-sort-an-array) |
+| [2363-merge-similar-items](https://github.com/janhvigupta368-design/Leetcode/tree/master/2363-merge-similar-items) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/janhvigupta368-design/Leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3731-find-missing-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/3731-find-missing-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -274,6 +276,7 @@ About the leetcode questions
 | [1512-number-of-good-pairs](https://github.com/janhvigupta368-design/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/janhvigupta368-design/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2295-replace-elements-in-an-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [2363-merge-similar-items](https://github.com/janhvigupta368-design/Leetcode/tree/master/2363-merge-similar-items) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/janhvigupta368-design/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/janhvigupta368-design/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3731-find-missing-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/3731-find-missing-elements) |
@@ -469,4 +472,8 @@ About the leetcode questions
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0169-majority-element) |
+## Ordered Set
+|  |
+| ------- |
+| [2363-merge-similar-items](https://github.com/janhvigupta368-design/Leetcode/tree/master/2363-merge-similar-items) |
 <!---LeetCode Topics End-->
