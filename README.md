@@ -415,6 +415,7 @@ About the leetcode questions
 | [0206-reverse-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0328-odd-even-linked-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Binary Indexed Tree
 |  |
@@ -424,6 +425,7 @@ About the leetcode questions
 ## Depth-First Search
 |  |
 | ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/janhvigupta368-design/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/janhvigupta368-design/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/janhvigupta368-design/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -480,4 +482,8 @@ About the leetcode questions
 |  |
 | ------- |
 | [2363-merge-similar-items](https://github.com/janhvigupta368-design/Leetcode/tree/master/2363-merge-similar-items) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
