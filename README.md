@@ -98,6 +98,7 @@ About the leetcode questions
 | [1512-number-of-good-pairs](https://github.com/janhvigupta368-design/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/janhvigupta368-design/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/janhvigupta368-design/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/janhvigupta368-design/Leetcode/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/janhvigupta368-design/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/janhvigupta368-design/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -354,6 +355,7 @@ About the leetcode questions
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/janhvigupta368-design/Leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/janhvigupta368-design/Leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/janhvigupta368-design/Leetcode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Geometry
 |  |
 | ------- |
@@ -418,6 +420,7 @@ About the leetcode questions
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/janhvigupta368-design/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Binary Indexed Tree
 |  |
 | ------- |
