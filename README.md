@@ -420,6 +420,7 @@ About the leetcode questions
 | [0234-palindrome-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0707-design-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0707-design-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/janhvigupta368-design/Leetcode/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -455,6 +456,7 @@ About the leetcode questions
 ## Design
 |  |
 | ------- |
+| [0707-design-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/janhvigupta368-design/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
