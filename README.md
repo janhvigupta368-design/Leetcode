@@ -10,6 +10,7 @@ About the leetcode questions
 | [0014-longest-common-prefix](https://github.com/janhvigupta368-design/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/janhvigupta368-design/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/janhvigupta368-design/Leetcode/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/janhvigupta368-design/Leetcode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/janhvigupta368-design/Leetcode/tree/master/0036-valid-sudoku) |
@@ -130,6 +131,7 @@ About the leetcode questions
 | [0015-3sum](https://github.com/janhvigupta368-design/Leetcode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/janhvigupta368-design/Leetcode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
