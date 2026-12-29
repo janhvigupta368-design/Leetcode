@@ -270,6 +270,7 @@ About the leetcode questions
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/janhvigupta368-design/Leetcode/tree/master/0036-valid-sudoku) |
+| [0138-copy-list-with-random-pointer](https://github.com/janhvigupta368-design/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/janhvigupta368-design/Leetcode/tree/master/0205-isomorphic-strings) |
@@ -421,6 +422,7 @@ About the leetcode questions
 | [0061-rotate-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/janhvigupta368-design/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0147-insertion-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0147-insertion-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/0203-remove-linked-list-elements) |
