@@ -115,6 +115,7 @@ About the leetcode questions
 | [0047-permutations-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/janhvigupta368-design/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/janhvigupta368-design/Leetcode/tree/master/0268-missing-number) |
@@ -137,6 +138,7 @@ About the leetcode questions
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/janhvigupta368-design/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0189-rotate-array) |
@@ -346,6 +348,7 @@ About the leetcode questions
 ## Divide and Conquer
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/janhvigupta368-design/Leetcode/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/janhvigupta368-design/Leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0912-sort-an-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0912-sort-an-array) |
@@ -401,6 +404,7 @@ About the leetcode questions
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0148-sort-list) |
 | [0912-sort-an-array](https://github.com/janhvigupta368-design/Leetcode/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -428,6 +432,7 @@ About the leetcode questions
 | [0138-copy-list-with-random-pointer](https://github.com/janhvigupta368-design/Leetcode/tree/master/0138-copy-list-with-random-pointer) |
 | [0143-reorder-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0143-reorder-list) |
 | [0147-insertion-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/janhvigupta368-design/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/janhvigupta368-design/Leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/janhvigupta368-design/Leetcode/tree/master/0206-reverse-linked-list) |
